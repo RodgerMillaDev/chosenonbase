@@ -1,0 +1,823 @@
+@media (max-height: 400px) {
+}
+
+@media only screen and (min-width: 1620px) {
+  .dreamersTittle,
+  .dreamersTitDesc,
+  .actBackWords,
+  .dCards,
+  .actHeroImgData,
+  .donorPlacer,
+  .cLinksPlacer,
+  .footerPlacer {
+    width: 1220px;
+  }
+  .actHeroCont img {
+    rotate: 20deg;
+    width: 100%;
+    position: absolute;
+    opacity: 0.3;
+    transform: skewX(-20deg);
+  }
+  .actBackWords {
+    margin-bottom: 0;
+    height: 20%;
+  }
+  .actBackWordsWrap p {
+    color: var(--ter-color);
+    position: absolute;
+    left: 10%;
+    font-size: 20px;
+    top: 1%;
+    z-index: 1;
+    font-family: Noctra;
+  }
+  .actBackWordsWrap h1 {
+    color: var(--sec-color);
+    font-family: Eras;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 1;
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    font-size: 180px;
+  }
+  .actBackWordsWrap h2 {
+    font-family: Noctra;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    z-index: 3;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.372);
+    top: 25%;
+    font-size: 100px;
+    color: var(--ter-color);
+  }
+  .actHeroImg {
+    width: 60%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  .actHeroImg img {
+    width: 40vw;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.479));
+    z-index: 4;
+  }
+  .dcard {
+    height: fit-content;
+    width: 30%;
+    background: aliceblue;
+    border-radius: 15px;
+    display: flex;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.309);
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 2% 0;
+  }
+  .arrowNft {
+    position: absolute;
+    width: 150px;
+    transform: scaleX(-1);
+    rotate: 45deg;
+    right: 30%;
+    z-index: 2;
+    bottom: -50px;
+  }
+  p {
+    font-size: 0.9rem;
+  }
+
+  .donor {
+    height: 80vh;
+  }
+  .dCards {
+    height: fit-content;
+    display: flex;
+    padding: 5vh 0;
+    flex-direction: row;
+    margin: 0 auto;
+    justify-content: space-around;
+  }
+  .dcard {
+    height: fit-content;
+    width: 30%;
+    background: aliceblue;
+    border-radius: 15px;
+    display: flex;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.309);
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+}
+
+@media (min-width: 993px) and (max-width: 1024px) {
+  .actBackWordsWrap p {
+    color: var(--ter-color);
+    position: absolute;
+    left: 5%;
+    font-size: 20px;
+    top: 1%;
+    z-index: 1;
+    font-family: Noctra;
+  }
+  .actBackWordsWrap h1 {
+    color: var(--sec-color);
+    font-family: Eras;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 1;
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    font-size: 170px;
+  }
+  .actBackWordsWrap h2 {
+    font-family: Noctra;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    z-index: 3;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.372);
+    top: 25%;
+    font-size: 110px;
+    color: var(--ter-color);
+  }
+  .clinks {
+    background: var(--pri-color);
+    height: 90vh;
+    width: 100vw;
+    overflow: hidden;
+    padding: 5vh 0;
+  }
+  .cLinksPlacer {
+    width: 90%;
+    margin: 0 auto;
+    position: relative;
+    height: 100%;
+  }
+  .clinkTitle {
+    width: 100%;
+    height: 180px;
+  }
+  .cLinkWrap {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+
+  .cLinkWrap h1 {
+    font-family: Eras;
+    color: var(--sec-color);
+    position: absolute;
+    font-size: 130px;
+  }
+  .dogFoot {
+    position: absolute;
+    bottom: -10%;
+    width: 180px;
+    z-index: 2;
+    right: 60%;
+  }
+  .footLeft img {
+    width: 70px;
+    margin-bottom: 20px;
+  }
+  .cLinkWrap h2 {
+    font-family: Noctra;
+    position: absolute;
+    font-size: 100px;
+    position: absolute;
+    top: 30%;
+    color: var(--ter-color);
+  }
+  .cLinkImg {
+    width: 100%;
+    height: 70vh;
+    z-index: 2;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .fontContCopy .kaline {
+    width: 60%;
+    height: 2px;
+    background: rgba(240, 248, 255, 0.497);
+  }
+  .footLeft p {
+    width: 80%;
+    color: rgba(240, 248, 255, 0.637);
+  }
+  .cLinkImg img {
+    width: 400px;
+  }
+  .cLinkCont {
+    position: absolute;
+    right: 0;
+    width: 30%;
+    z-index: 3;
+    text-align: end;
+    bottom: 10%;
+  }
+  .cLinkCont p {
+    margin-bottom: 20px;
+    color: aliceblue;
+  }
+  .cLinkCont button {
+    padding: 10px 40px;
+    border-radius: 6px;
+    border: none;
+    background: var(--ter-color);
+    color: black;
+    font-family: Noctra;
+  }
+  .clinkContSocial {
+    position: absolute;
+    left: 0;
+    height: 50vh;
+    width: 30%;
+    z-index: 4;
+
+    bottom: 10%;
+  }
+  .clinkContSocial img {
+    border-radius: 50%;
+    position: absolute;
+    transform: translatey(0px);
+    animation: float 6s ease-in-out infinite;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.1));
+    width: 60px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    height: 60px;
+  }
+  .clinkContSocial img:hover {
+    scale: 1.5;
+  }
+  .csi1 {
+    right: 0;
+    top: 20%;
+  }
+  .csi2 {
+    right: 40%;
+    top: 0%;
+  }
+  .csi3 {
+    right: 30%;
+    bottom: 5%;
+  }
+  .csi4 {
+    left: 10%;
+    bottom: 25%;
+  }
+  p {
+    font-size: 0.85rem;
+  }
+  .dreamersTittle h1 {
+    font-family: Eras;
+    color: var(--sec-color);
+    position: absolute;
+    font-size: 150px;
+  }
+  .dreamersTittle h2 {
+    font-family: Noctra;
+    position: absolute;
+    line-height: normal;
+    font-size: 100px;
+    bottom: -30px;
+    color: var(--ter-color);
+  }
+
+  .cardIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+    background: var(--ter3-color);
+    align-items: center;
+  }
+  .cardPlc h4 {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+  }
+  .dCards {
+    width: 95%;
+    height: fit-content;
+    display: flex;
+    padding: 5vh 0;
+    flex-direction: row;
+    margin: 0 auto;
+    justify-content: space-around;
+  }
+  .cardPlc p {
+    font-size: 0.8rem;
+    margin-bottom: 5%;
+  }
+  .dcard {
+    height: fit-content;
+    width: 30%;
+    background: aliceblue;
+    border-radius: 15px;
+    display: flex;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.309);
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  .cards {
+    position: relative;
+    margin: 50px auto;
+    height: 300px;
+    width: 200px;
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: bold;
+  }
+  .actHeroCont p {
+    width: 75%;
+    text-align: center;
+    justify-content: center;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    font-size: Telex;
+    height: 100%;
+  }
+
+  .actHeroCont img {
+    rotate: 20deg;
+    width: 90%;
+    position: absolute;
+    opacity: 0.3;
+    transform: skewX(-20deg);
+  }
+}
+@media only screen and (max-width: 992px) {
+  p {
+    font-size: 0.8rem;
+  }
+  .Hero {
+    height: 100vh;
+  }
+  .nav {
+    display: none;
+  }
+  .actBackWords {
+    margin-bottom: 0;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .actBackWordsWrap {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .actBackWordsWrap img {
+    bottom: 0%;
+    transform: translateY(-50%);
+  }
+  .actHeroImgData {
+    height: 50%;
+
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+  }
+  .actHeroImg {
+    width: 90%;
+    position: relative;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    height: 60%;
+  }
+  .actHero {
+    padding: 0;
+    height: 88vh;
+  }
+  .actHeroImg img {
+    width: 80%;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.479));
+    z-index: 4;
+    margin-bottom: 20%;
+  }
+
+  .actHeroCont {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+  .actHeroCont p {
+    width: 90%;
+    text-align: center;
+    justify-content: center;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    top: 15%;
+    font-size: Telex;
+    height: fit-content;
+  }
+  .actHeroCont img {
+    rotate: 20deg;
+    width: 70%;
+    position: absolute;
+    opacity: 0.3;
+    display: none;
+    transform: skewX(-20deg);
+  }
+
+  .cards {
+    position: relative;
+    margin: 50px auto;
+    height: 300px;
+    width: 200px;
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: bold;
+  }
+  .nftsMore {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    margin: 0 auto;
+    flex-direction: column;
+  }
+  .nftsMore p {
+    text-align: center;
+    color: aliceblue;
+    font-size: 1.3rem;
+    font-family: Noctra;
+  }
+  .arrowNft {
+    position: absolute;
+    width: 100px;
+    transform: scaleX(-1);
+    rotate: 45deg;
+    right: 5%;
+    z-index: 2;
+    bottom: -20px;
+  }
+
+  .dreamersTittle {
+    height: 65px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+  }
+  .dreamersTittle h1 {
+    font-family: Eras;
+    color: var(--sec-color);
+    position: absolute;
+    font-size: 15vw;
+  }
+  .dreamersTittle h2 {
+    font-family: Noctra;
+    position: absolute;
+    font-size: 12vw;
+    bottom: -50%;
+    color: var(--ter-color);
+  }
+  .dreamersTitDesc {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    margin: 0 auto;
+  }
+  .dreamersTitDesc p {
+    width: 100%;
+    margin: 50px 0 40px 0;
+  }
+  .actBackWordsWrap p {
+    color: var(--ter-color);
+    left: 10%;
+    font-size: 20px;
+
+    display: none;
+    top: 0%;
+    z-index: 1;
+    font-family: Noctra;
+  }
+  .actBackWordsWrap h1 {
+    color: var(--sec-color);
+    font-family: Eras;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 1;
+    z-index: 2;
+    text-align: center;
+    font-size: 18vw;
+  }
+  .actBackWordsWrap h2 {
+    font-family: Noctra;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 100%;
+    z-index: 3;
+    position: relative;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.372);
+    top: 10%;
+    font-size: 12vw;
+    color: var(--ter-color);
+  }
+  .dCards {
+    width: 90%;
+    height: fit-content;
+    display: flex;
+    padding: 2vh 0;
+    flex-direction: column;
+    margin: 0 auto;
+    justify-content: space-around;
+  }
+  .dcard {
+    height: fit-content;
+    width: 100%;
+    background: aliceblue;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.309);
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  .donor {
+    height: fit-content;
+  }
+  .donorPlacer {
+    display: flex;
+    flex-direction: column;
+  }
+  .donorPlacer .sos8 {
+    width: fit-content;
+    height: 100%;
+    position: absolute;
+    font-size: 200px;
+    bottom: 0% !important;
+    right: 0%;
+    transform: translate(0%, -50%);
+    font-family: Eras;
+    color: #fdfdfd13;
+    line-height: 180px;
+    text-wrap: nowrap;
+    text-overflow: clip;
+    z-index: 1;
+  }
+  .laSacoAct {
+    position: absolute;
+    opacity: 0.4;
+    left: 50%;
+    width: 95vw;
+
+    transform: translateX(-50%);
+  }
+  .donorbtm {
+    height: fit-content;
+    width: 100%;
+    position: relative;
+  }
+  .donorLeft {
+    width: 100%;
+    height: fit-content;
+  }
+  .laSacoLogo {
+    left: 50%;
+    top: 50%;
+    position: absolute;
+
+    width: 40vw;
+    transform: translate(-50%, -50%);
+  }
+  .donorRighttOP {
+    justify-content: center;
+    align-items: center;
+  }
+  .donorRighttOP p {
+    text-align: center;
+    width: 100%;
+  }
+  .donorRight {
+    width: 100%;
+  }
+  .donorRightbTM img {
+    width: 90vw;
+  }
+  .donderTop {
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .dnArow {
+    position: absolute;
+    transform: scaleX(-1);
+    rotate: 30deg;
+    display: none;
+    width: 150px;
+    right: 0;
+  }
+  .donorbtm h2 {
+    text-align: center;
+    font-family: Noctra;
+    color: var(--ter4-color);
+    font-size: 14vw;
+  }
+  .clinks {
+    background: var(--pri-color);
+    height:fit-content;
+    width: 100vw;
+    padding: 5vh 0;
+  }
+  .cLinksPlacer {
+    width: 90%;
+    margin: 0 auto;
+    position: static !important;
+
+    padding: 0;
+    height:fit-content;
+  }
+  .clinkTitle {
+    width: 100%;
+    height: 10vh;
+  }
+  .cLinkWrap {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  .cLinkImg {
+    width: 100%;
+    overflow: hidden;
+    height: 50vh;
+    z-index: 2;
+    position: static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cLinkCont {
+    width: 100%;
+    position: static;
+    height: auto;
+  }
+  .cLinkImg img {
+    width: 100%;
+  }
+
+  .clinkContSocial{
+  position: static;
+  left: 0;
+  height: 15vh;
+  width: 100%;
+  z-index: 4;
+  bottom: 10%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  
+}
+.clinkContSocial img:hover{
+  scale: 1.3;
+}
+.clinkContSocial img{
+  border-radius: 50%;
+  position: static;
+  	transform: translatey(0px);
+	animation: float 6s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.1));
+  width: 60px;
+  cursor: pointer;
+  transition: .3s ease;
+  height: 60px;
+}
+  .cLinkWrap h1 {
+    font-family: Eras;
+    color: var(--sec-color);
+    position: absolute;
+    font-size: 14vw;
+  }
+  .cLinkWrap h2 {
+    font-family: Noctra;
+    position: absolute;
+    font-size: 11vw;
+    position: absolute;
+    top: 40%;
+    color: var(--ter-color);
+  }
+  .cLinkCont p{
+  margin-bottom: 20px;
+  text-align: center;
+  color: aliceblue;
+}
+.cLinkCont{
+  justify-content: center;
+  align-items: center;
+    text-align: center;
+
+}
+.cLinkCont button{
+ padding: 10px 40px;
+ margin: 0 auto;
+  border-radius: 6px;
+  border: none;
+  background: var(--ter-color);
+  color: black;
+  font-family: Noctra; 
+}
+footer{
+  height: fit-content;
+      padding: 5vh 0;
+
+}
+.footerPlacer{
+  height: fit-content;
+
+}
+.footCont{
+  flex-direction: column;
+}
+.footerRight{
+  width: 100%;
+  height: fit-content;
+  margin-bottom: 30px;
+  align-items: center;
+}
+.dogFoot{
+  position: absolute;
+  bottom: -5%;
+  width: 30%;
+  z-index: 2;
+  right: 70%;
+}
+.fontContCopy .kaline{
+  width: 70%;
+  height: 2px;
+  background: rgba(240, 248, 255, 0.497);
+}
+.fontContCopy p{
+  margin-top: 10px;
+  font-size: .6rem;
+  text-align: end;
+    color: rgba(240, 248, 255, 0.637);
+
+}
+.footLeft{
+  width: 100%;
+  text-align: center;
+  height: fit-content;
+  margin-bottom: 30px;
+}
+.footLeft p{
+  width: 100%;
+}
+}
