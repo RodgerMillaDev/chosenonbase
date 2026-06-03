@@ -15,8 +15,12 @@
     font-family: Eras;
     src: url(../media/eras-itc-bold.ttf);
 }
+@font-face {
+    font-family: Ruthlingos;
+    src: url(../media/Ruthligos.ttf);
+}
 p{
-    font-size: 1rem;
+    font-size: 1.04rem !important;
       line-height: 25px;
 
 }
@@ -111,16 +115,20 @@ border: 1px solid rgba(255, 255, 255, 0.3);
 .actBackWordsWrap p{
   color: var(--ter-color);
   position: absolute;
-  left: 10%;
-  font-size: 20px;
-  top: 1%;
+  transform: translateX(-50%);
+  text-align: center;
+  left: 50%;
+  font-size: 100px !important;
+  top: 10px;
   z-index: 1;
-  font-family: Noctra;
+  font-family: Ruthlingos !important;
 }
 .actBackWordsWrap h1{
   color: var(--sec-color);
   font-family: Eras;
   left: 50%;
+  -webkit-text-stroke-width: 2px; /* Sets the outline width */
+  -webkit-text-stroke-color: #ffb51694; /* Sets the outline color */  
   transform: translateX(-50%);
   text-align: center;
   width: 100%;
@@ -138,6 +146,8 @@ border: 1px solid rgba(255, 255, 255, 0.3);
   text-align: center;
   width: 100%;
   position: absolute;
+  -webkit-text-stroke-width: 2px; /* Sets the outline width */
+  -webkit-text-stroke-color: #6430a3c9; /* Sets the outline color */ 
   z-index: 3;
   text-shadow: 0 0 20px rgba(0, 0, 0, 0.372);
   top: 25%;
@@ -190,9 +200,10 @@ border: 1px solid rgba(255, 255, 255, 0.3);
 }
 .actHeroCont img{
     rotate: 20deg;
-    width: 70%;
+    width: 80% !important;
     position: absolute;
-    opacity: .3;
+    
+    opacity: 1;
     transform: skewX(-20deg);
 }
 .findUs{
@@ -219,6 +230,8 @@ border: 1px solid rgba(255, 255, 255, 0.3);
    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.301));
     margin: 0 10px;
     cursor: pointer;
+    height: 40px;
+    border-radius: 50%;
 }
 .findUsWrap{
     width: fit-content;
@@ -348,7 +361,7 @@ border: 1px solid rgba(255, 255, 255, 0.3);
 }
 .cardImg{
     width: 100%;
-    height: 70%;
+    height: 80%;
     overflow: hidden;
     border-radius: 10px;
     
@@ -361,7 +374,7 @@ border: 1px solid rgba(255, 255, 255, 0.3);
 }
 .cardDesc{
     width: 100%;
-    height: 30%;
+    height: 20%;
     justify-content: space-between;
     align-items: center;
     display: flex;
@@ -399,7 +412,7 @@ border: 1px solid rgba(255, 255, 255, 0.3);
     justify-content: center;
     display: flex;
     align-items: center;
-    height: calc(100% - 40px);
+    height: 100%;
     flex-direction: row ;
     width: 100%;
   
@@ -420,12 +433,9 @@ border: 1px solid rgba(255, 255, 255, 0.3);
 .cardActDesc p:first-child{
     color: rgba(0, 0, 0, 0.736);
     font-size: 1.1rem;
-        margin-bottom: -7px;
-
     text-align: start;
 }
 .cardActDesc p:last-child{
-    margin-top: -7px;
     color: rgba(0, 0, 0, 0.428);
     font-weight: 100;
 }
@@ -532,12 +542,16 @@ border: 1px solid rgba(255, 255, 255, 0.3);
   font-family: Eras;
   color: var(--sec-color);
   position: absolute;
+    -webkit-text-stroke-width: 2px; /* Sets the outline width */
+  -webkit-text-stroke-color: #ffb51694; /* Sets the outline color */  
   font-size: 170px;
 }
 .dreamersTittle h2{
   font-family: Noctra;
   position: absolute;
   line-height: normal;
+  -webkit-text-stroke-width: 2px; /* Sets the outline width */
+  -webkit-text-stroke-color: #6430a3c9; /* Sets the outline color */ 
   font-size: 130px;
   bottom: -60px;
   color: var(--ter-color);
@@ -752,6 +766,11 @@ border: 1px solid rgba(255, 255, 255, 0.3);
   font-family: Noctra;
   color: var(--ter4-color);
   font-size: 100px;
+  
+
+
+    -webkit-text-stroke-width: 2px; /* Sets the outline width */
+  -webkit-text-stroke-color: #ffb51694; /* Sets the outline color */ 
 }
 .dnArow{
   position: absolute;
@@ -790,11 +809,14 @@ border: 1px solid rgba(255, 255, 255, 0.3);
   
     font-family: Eras;
   color: var(--sec-color);
-  position: absolute;
+    -webkit-text-stroke-width: 2px; /* Sets the outline width */
+  -webkit-text-stroke-color: #ffb51694; /* Sets the outline color */  
   font-size: 170px;
 }
 .cLinkWrap h2{
   font-family: Noctra;
+  -webkit-text-stroke-width: 2px; /* Sets the outline width */
+  -webkit-text-stroke-color: #6430a3c9; /* Sets the outline color */ 
   position: absolute;
   font-size: 130px;
   position: absolute;
@@ -982,4 +1004,216 @@ footer{
   font-size: .8rem;
     color: rgba(240, 248, 255, 0.637);
 
+}
+.deVideo{
+  width: 50vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  height: 50vh;
+  border: 4px solid var(--ter-color);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 30px;
+}
+.codeWrap{
+  width: fit-content;
+  height: 50px;
+  overflow: hidden;
+  background: aliceblue;
+  display: flex;
+  flex-direction: row;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.codeImge{
+  width: 40px;
+  height: 40px;
+  flex-direction: row;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.codeImge img{
+  width: 30px;
+}
+.codeText{
+  width: fit-content;
+  display: flex;
+  padding: 0 10px;
+  justify-content: center;
+  align-items: center;
+  margin: 0 5px;
+  height: 40px;
+  overflow: hidden;
+
+}
+.codeText p{
+  color: black;
+  font-family: Telex;
+  margin: 0;
+}
+.codecopyIcon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  cursor: pointer;
+  height: 40px;
+  margin-right: 10px;
+  
+}
+.codecopyIcon .faIcon{
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+}
+
+#rotateAnim{
+  width: 100vw;
+  height: 100vh;
+  background: var(--ter3-color);
+  background: var(--pri-color);
+  padding-top: 10vh;
+
+}
+.rotatePlc{
+  width: 90%;
+  margin: 0 auto;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.rotateSlides{
+  position: absolute;
+  width: 200px;
+  z-index: 2;
+  height: 250px;
+  top: 10%;
+  transform: perspective(1000px);
+  left: calc(50% - 100px);
+  transform-style: preserve-3d;
+  animation:  autoRun 20s linear infinite;
+}
+@keyframes autoRun {
+  from{
+    transform: perspective(1000px) rotateX(-16deg) rotateY(0deg);
+  }to{
+        transform: perspective(1000px) rotateX(-16deg) rotateY(360deg);
+
+  }
+}
+.slideNft {
+  position: absolute;
+  inset: 0;
+  transform:
+    rotateY(calc((var(--position) - 1) * (360deg / var(--quantity))))
+    translateZ(400px);
+  overflow: hidden;
+  border-radius: 15px;
+  width: 200px;
+
+
+}
+.slideNft img{
+  width: 100%;
+  
+  height: 100%;
+  object-fit: cover;
+}
+.model{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 1;
+  bottom: 0;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+
+.model img{
+  width: 40vw;
+}
+#vidaNft{
+  width: 100vw;
+  background: #191919;
+  height: 90vh;
+  padding: 10vh 0;
+}
+.vidaPlc{
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 100%;
+}
+.vidaWrap{
+  height: 100%;
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  z-index: 2;  
+  margin-right: 5%;
+  overflow: hidden;
+}
+.vidaWrap  video{
+  object-fit: contain;
+    border-radius: 20px;
+
+}
+.vidaCont{
+  width: 55%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: start;
+}
+
+.vidaContTop{
+  width: 100% !important;
+
+  text-align: start;
+  height: fit-content !important;
+
+}
+.vidaContNBtm{
+    width: 100% !important;
+
+  text-align: start;
+  height: fit-content !important;
+
+}
+.vidaContMid{
+  height: fit-content !important;
+  margin: 2% 0;
+  width: 100%;
+}
+.vidaContMid h2{
+  font-size: 100px;
+  text-align: start;
+  color: var(--ter-color);
+  font-family: Eras;
+}
+.vidaContTop h3{
+  font-family: Noctra;
+
+  color: aliceblue;
+}
+.vidaContTop {
+  width: 100%;
+
+  height: 30%;
+}
+.vidaContNBtm p{
+  color: rgba(240, 248, 255, 0.562);
+  width: 80%;
 }

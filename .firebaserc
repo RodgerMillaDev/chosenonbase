@@ -1,5 +1,7 @@
 {
   "projects": {
-    "default": "chosenonbas"
-  }
+    "default": "chosenon-base"
+  },
+  "targets": {},
+  "etags": {}
 }
