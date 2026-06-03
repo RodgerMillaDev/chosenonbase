@@ -102,7 +102,6 @@ function toDiscord(){
 function toTwitter(){
   window.location.href="https://x.com/chosenoneonbase?s=21"
 }
-
 function toTelegram(){
   window.location.href="https://t.me/lebronsdogthechosenone"
 
